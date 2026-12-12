@@ -1,0 +1,87 @@
+{
+  "Accounts": {
+    "charls disel": {
+      "PIN": "8989",
+      "AccountNumber": "123456789",
+      "Balance": 7266.00,
+      "History": {
+        "2026-12-12T04:46:34.5757006Z": {
+          "Type": "withdrawed",
+          "Amount": 2000
+        },
+        "2026-12-12T04:47:01.2693007Z": {
+          "Type": "transfered",
+          "Amount": 2000,
+          "AccountNumber": "123456780"
+        },
+        "2026-12-12T04:47:37.4536865Z": {
+          "Type": "deposit",
+          "Amount": 7000
+        },
+        "2026-12-12T05:27:15.7478906Z": {
+          "Type": "transfered",
+          "Amount": 1234,
+          "AccountNumber": "123456781"
+        },
+        "2026-12-12T05:27:49.2541842Z": {
+          "Type": "deposit",
+          "Amount": 1000
+        },
+        "2026-12-12T05:27:52.8750802Z": {
+          "Type": "deposit",
+          "Amount": 1000
+        },
+        "2026-12-12T06:14:36.8086342Z": {
+          "Type": "withdrawed",
+          "Amount": 2000
+        },
+        "2026-12-12T06:20:14.7184570Z": {
+          "Type": "transfered",
+          "Amount": 2500,
+          "AccountNumber": "123456780"
+        }
+      }
+    },
+    "Hendrix escolar": {
+      "PIN": "4568",
+      "AccountNumber": "123456780",
+      "Balance": 26500.00,
+      "History": {
+        "2026-12-12T04:47:01.2693007Z": {
+          "Type": "recieved",
+          "Amount": 2000,
+          "AccountNumber": "123456789"
+        },
+        "2026-12-12T06:20:14.7184570Z": {
+          "Type": "recieved",
+          "Amount": 2500,
+          "AccountNumber": "123456789"
+        }
+      }
+    },
+    "Cassidy Go": {
+      "PIN": "4568",
+      "AccountNumber": "123456781",
+      "Balance": 28234.00,
+      "History": {
+        "2026-12-12T05:27:15.7478906Z": {
+          "Type": "recieved",
+          "Amount": 1234,
+          "AccountNumber": "123456789"
+        },
+        "2026-12-12T05:29:21.1252854Z": {
+          "Type": "withdrawed",
+          "Amount": 3000
+        },
+        "2026-12-12T05:29:37.8256102Z": {
+          "Type": "withdrawed",
+          "Amount": 2000
+        },
+        "2026-12-12T05:29:51.0751505Z": {
+          "Type": "deposit",
+          "Amount": 10000
+        }
+      }
+    }
+  }
+}
